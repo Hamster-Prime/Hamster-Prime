@@ -8,26 +8,24 @@
 
 ---
 
-<table width="100%">
+## 🤝 Sponsors
+
+<table>
 <tr>
 <td width="150" align="center"><a href="https://kfchost.com/center/routeflex"><img src="https://kfchost.com/center/assets/logo-eN3ROGdZ.png" width="72" alt="KFCHost"></a></td>
-<td><b><a href="https://kfchost.com/center/routeflex">KFCHost · Sponsor</a></b><br><b>Pick your route home.</b><br>Japan VPS with RouteFlex — switch your route by city and carrier. <i>Cloud, your way.</i></td>
+<td><b><a href="https://kfchost.com/center/routeflex">KFCHost</a></b><br><b>Pick your route home.</b><br>Japan VPS with RouteFlex — switch your route by city and carrier. <i>Cloud, your way.</i></td>
 </tr>
-</table>
-
-<table width="100%">
 <tr>
 <td width="150" align="center"><a href="https://rfchost.com/"><img src="assets/sponsors/rfchost.svg" width="126" alt="RFCHost"></a></td>
-<td><b><a href="https://rfchost.com/">RFCHost · Sponsor</a></b><br><b>From here, connect the world.</b><br>Hong Kong / US / Japan / Singapore on an optimized global network.</td>
+<td><b><a href="https://rfchost.com/">RFCHost</a></b><br><b>From here, connect the world.</b><br>Hong Kong / US / Japan / Singapore on an optimized global network.</td>
+</tr>
+<tr>
+<td width="150" align="center"><a href="https://po0.io/"><img src="https://console.po0.io/templates/lagom2/assets/img/logo/logo_big.1237348440.png" width="84" alt="po0"></a></td>
+<td><b><a href="https://po0.io/">PortChannel Zero</a></b><br><b>Enterprise-grade VPS, personal-friendly prices.</b><br>70+ data centers — faster, steadier, safer cloud hosting.</td>
 </tr>
 </table>
 
-<table width="100%">
-<tr>
-<td width="150" align="center"><a href="https://po0.io/"><img src="https://console.po0.io/templates/lagom2/assets/img/logo/logo_big.1237348440.png" width="84" alt="po0"></a></td>
-<td><b><a href="https://po0.io/">PortChannel Zero · Sponsor</a></b><br><b>Enterprise-grade VPS, personal-friendly prices.</b><br>70+ data centers — faster, steadier, safer cloud hosting.</td>
-</tr>
-</table>
+---
 
 I'm a builder who works across **network infrastructure** and **AI automation**.
 
