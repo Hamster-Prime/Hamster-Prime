@@ -8,21 +8,17 @@
 
 ---
 
-<div align="center">
+| | |
+| :---: | :--- |
+| <a href="https://kfchost.com/center/routeflex"><img src="https://kfchost.com/center/assets/logo-eN3ROGdZ.png" width="96" alt="KFCHost"></a> | **[KFCHost · Sponsor](https://kfchost.com/center/routeflex)**<br>**Pick your route home.**<br>Japan VPS with RouteFlex — switch your route by city and carrier. *Cloud, your way.* |
 
-<a href="https://kfchost.com/center/routeflex"><img src="https://kfchost.com/center/assets/logo-eN3ROGdZ.png" width="56" alt="KFCHost"></a>
+| | |
+| :---: | :--- |
+| <a href="https://rfchost.com/"><img src="assets/sponsors/rfchost.svg" width="96" alt="RFCHost"></a> | **[RFCHost · Sponsor](https://rfchost.com/)**<br>**From here, connect the world.**<br>Hong Kong / US / Japan / Singapore on an optimized global network. |
 
-**[KFCHost](https://kfchost.com/center/routeflex)** · Sponsor — Japan VPS with RouteFlex: pick your route home by city and carrier. *Cloud, your way.*
-
-<a href="https://rfchost.com/"><img src="assets/sponsors/rfchost.svg" width="126" alt="RFCHost"></a>
-
-**[RFCHost](https://rfchost.com/)** · Sponsor — Hong Kong / US / Japan / Singapore, an optimized network connecting the world.
-
-<a href="https://po0.io/"><img src="https://console.po0.io/templates/lagom2/assets/img/logo/logo_big.1237348440.png" width="72" alt="po0"></a>
-
-**[PortChannel Zero](https://po0.io/)** · Sponsor — Enterprise-grade VPS that individuals can afford, across 70+ data centers.
-
-</div>
+| | |
+| :---: | :--- |
+| <a href="https://po0.io/"><img src="https://console.po0.io/templates/lagom2/assets/img/logo/logo_big.1237348440.png" width="96" alt="po0"></a> | **[PortChannel Zero · Sponsor](https://po0.io/)**<br>**Enterprise-grade VPS, personal-friendly prices.**<br>70+ data centers — faster, steadier, safer cloud hosting. |
 
 I'm a builder who works across **network infrastructure** and **AI automation**.
 
