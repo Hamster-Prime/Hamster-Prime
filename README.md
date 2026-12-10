@@ -8,17 +8,26 @@
 
 ---
 
-| | |
-| :---: | :--- |
-| <a href="https://kfchost.com/center/routeflex"><img src="https://kfchost.com/center/assets/logo-eN3ROGdZ.png" width="96" alt="KFCHost"></a> | **[KFCHost · Sponsor](https://kfchost.com/center/routeflex)**<br>**Pick your route home.**<br>Japan VPS with RouteFlex — switch your route by city and carrier. *Cloud, your way.* |
+<table width="100%">
+<tr>
+<td width="150" align="center"><a href="https://kfchost.com/center/routeflex"><img src="https://kfchost.com/center/assets/logo-eN3ROGdZ.png" width="72" alt="KFCHost"></a></td>
+<td><b><a href="https://kfchost.com/center/routeflex">KFCHost · Sponsor</a></b><br><b>Pick your route home.</b><br>Japan VPS with RouteFlex — switch your route by city and carrier. <i>Cloud, your way.</i></td>
+</tr>
+</table>
 
-| | |
-| :---: | :--- |
-| <a href="https://rfchost.com/"><img src="assets/sponsors/rfchost.svg" width="96" alt="RFCHost"></a> | **[RFCHost · Sponsor](https://rfchost.com/)**<br>**From here, connect the world.**<br>Hong Kong / US / Japan / Singapore on an optimized global network. |
+<table width="100%">
+<tr>
+<td width="150" align="center"><a href="https://rfchost.com/"><img src="assets/sponsors/rfchost.svg" width="126" alt="RFCHost"></a></td>
+<td><b><a href="https://rfchost.com/">RFCHost · Sponsor</a></b><br><b>From here, connect the world.</b><br>Hong Kong / US / Japan / Singapore on an optimized global network.</td>
+</tr>
+</table>
 
-| | |
-| :---: | :--- |
-| <a href="https://po0.io/"><img src="https://console.po0.io/templates/lagom2/assets/img/logo/logo_big.1237348440.png" width="96" alt="po0"></a> | **[PortChannel Zero · Sponsor](https://po0.io/)**<br>**Enterprise-grade VPS, personal-friendly prices.**<br>70+ data centers — faster, steadier, safer cloud hosting. |
+<table width="100%">
+<tr>
+<td width="150" align="center"><a href="https://po0.io/"><img src="https://console.po0.io/templates/lagom2/assets/img/logo/logo_big.1237348440.png" width="84" alt="po0"></a></td>
+<td><b><a href="https://po0.io/">PortChannel Zero · Sponsor</a></b><br><b>Enterprise-grade VPS, personal-friendly prices.</b><br>70+ data centers — faster, steadier, safer cloud hosting.</td>
+</tr>
+</table>
 
 I'm a builder who works across **network infrastructure** and **AI automation**.
 
