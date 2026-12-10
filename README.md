@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<a href="https://kfchost.com/center/routeflex"><img src="https://kfchost.com/center/assets/logo-eN3ROGdZ.png" width="56" alt="KFCHost"></a>&nbsp;&nbsp;&nbsp;<a href="https://rfchost.com/"><img src="assets/sponsors/rfchost.svg" width="126" alt="RFCHost"></a>&nbsp;&nbsp;&nbsp;<a href="https://po0.io/"><img src="assets/sponsors/po0.svg" width="158" alt="PortChannel Zero"></a>
+<a href="https://kfchost.com/center/routeflex"><img src="https://kfchost.com/center/assets/logo-eN3ROGdZ.png" width="56" alt="KFCHost"></a>&nbsp;&nbsp;&nbsp;<a href="https://rfchost.com/"><img src="assets/sponsors/rfchost.svg" width="126" alt="RFCHost"></a>&nbsp;&nbsp;&nbsp;<a href="https://po0.io/"><img src="https://console.po0.io/templates/lagom2/assets/img/logo/logo_big.1237348440.png" width="72" alt="po0"></a>
 
 ### Every packet deserves a way home. 🏠
 
