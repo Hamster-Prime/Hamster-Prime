@@ -8,6 +8,18 @@
 
 ---
 
+<div align="center">
+
+<a href="https://kfchost.com/center/routeflex"><img src="https://kfchost.com/center/assets/logo-eN3ROGdZ.png" width="56" alt="KFCHost"></a>&nbsp;&nbsp;&nbsp;<a href="https://rfchost.com/"><img src="assets/sponsors/rfchost.svg" width="126" alt="RFCHost"></a>&nbsp;&nbsp;&nbsp;<a href="https://po0.io/"><img src="assets/sponsors/po0.svg" width="158" alt="PortChannel Zero"></a>
+
+### Every packet deserves a way home. 🏠
+
+**[KFCHost RouteFlex](https://kfchost.com/center/routeflex)** Japan VPS, pick your route home · **[RFCHost](https://rfchost.com/)** global optimized network · **[PortChannel Zero](https://po0.io/)** enterprise-grade VPS
+
+*Cloud, your way.*
+
+</div>
+
 I'm a builder who works across **network infrastructure** and **AI automation**.
 
 I started with MikroTik routers and Shell scripts, and somehow ended up building Telegram bots that think for themselves.
@@ -33,12 +45,6 @@ I don't build things to show off. I build things because they need to exist.
 Every project starts the same way: I hit a problem that's too repetitive, too slow, or too annoying to deal with manually. Then I automate it.
 
 The best code I write is the code I forget is running.
-
----
-
-| | |
-| :---: | :--- |
-| <img src="https://kfchost.com/center/assets/logo-eN3ROGdZ.png" width="44" alt="KFCHost"><br><img src="assets/sponsors/rfchost.svg" width="110" alt="RFCHost"><br><img src="assets/sponsors/po0.svg" width="140" alt="PortChannel Zero"> | **Sponsors**<br>**Wherever your cloud is, the route is clear.**<br>Japan route-switching VPS · Global optimized network · Enterprise-grade VPS<br>[![KFCHost](https://img.shields.io/badge/KFCHost-%E2%86%92-1f3a5f?style=for-the-badge)](https://kfchost.com/center/routeflex) [![RFCHost](https://img.shields.io/badge/RFCHost-%E2%86%92-0e7a55?style=for-the-badge)](https://rfchost.com/) [![PortChannel Zero](https://img.shields.io/badge/PortChannel_Zero-%E2%86%92-c2410c?style=for-the-badge)](https://po0.io/) |
 
 ---
 
