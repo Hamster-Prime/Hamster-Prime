@@ -8,7 +8,7 @@
 
 ---
 
-<h2 align="center">🤝 Sponsors</h2>
+<h2 align="center">🤝 Special Thanks</h2>
 
 <table>
 <tr>
